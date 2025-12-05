@@ -1,0 +1,21 @@
+# == Schema Information
+#
+# Table name: inventory_reservations
+#
+#  id                :integer          not null, primary key
+#  order_item_id     :integer          not null
+#  reserved_quantity :integer
+#  status            :string
+#  created_at        :datetime         not null
+#  updated_at        :datetime         not null
+#
+
+one:
+  order_item: one
+  reserved_quantity: 1
+  status: MyString
+
+two:
+  order_item: two
+  reserved_quantity: 1
+  status: MyString

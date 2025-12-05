@@ -1,0 +1,21 @@
+# == Schema Information
+#
+# Table name: products
+#
+#  id         :integer          not null, primary key
+#  name       :string
+#  price      :decimal(, )
+#  stock      :integer
+#  created_at :datetime         not null
+#  updated_at :datetime         not null
+#
+
+one:
+  name: MyString
+  price: 9.99
+  stock: 1
+
+two:
+  name: MyString
+  price: 9.99
+  stock: 1

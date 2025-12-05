@@ -1,0 +1,24 @@
+# == Schema Information
+#
+# Table name: payments
+#
+#  id             :integer          not null, primary key
+#  order_id       :integer          not null
+#  amount         :decimal(, )
+#  status         :string
+#  transaction_id :string
+#  created_at     :datetime         not null
+#  updated_at     :datetime         not null
+#
+
+one:
+  order: one
+  amount: 9.99
+  status: MyString
+  transaction_id: MyString
+
+two:
+  order: two
+  amount: 9.99
+  status: MyString
+  transaction_id: MyString
