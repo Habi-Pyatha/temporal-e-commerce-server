@@ -56,7 +56,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "pry", "~> 0.15.2"
+gem "pry", "~> 0.16.0"
 
 gem "rack-cors", "~> 3.0"
 
